@@ -46,6 +46,7 @@ The repository includes `SpawnDev.BlazorJS.NexStar.App`, a full-featured Progres
 |---------|--------|---------|
 | **Satellite TLE Data** | [CelesTrak](https://celestrak.org/) | Free for non-commercial use |
 | **Aircraft Data** | [OpenSky Network](https://opensky-network.org/) | Free API (non-commercial) |
+| PL2303 USB-to-serial driver (WebUSB) | init sequence from [pl2303-webusb](https://github.com/Folleon/pl2303-webusb) (Folleon GmbH; based on Tidepool's pl2303) | MIT |
 
 ### Dependencies
 
